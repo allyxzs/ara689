@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo ARA 689 — casa de bonecas com cômodos acesos">
+  <rect x="10" y="10" width="220" height="220" rx="28" fill="#1d2733"/>
+  <circle cx="196" cy="42" r="17" fill="#f2e7c9"/>
+  <circle cx="204" cy="38" r="14" fill="#1d2733"/>
+  <polygon points="34,96 120,40 206,96" fill="#8a4a3a" stroke="#5d3226" stroke-width="4"/>
+  <rect x="46" y="96" width="148" height="96" fill="#26303c" stroke="#e8dcc0" stroke-width="5"/>
+  <rect x="46" y="96" width="74" height="48" fill="#f7d98a" stroke="#e8dcc0" stroke-width="3"/>
+  <rect x="120" y="96" width="74" height="48" fill="#39434e" stroke="#e8dcc0" stroke-width="3"/>
+  <rect x="46" y="144" width="74" height="48" fill="#39434e" stroke="#e8dcc0" stroke-width="3"/>
+  <rect x="120" y="144" width="74" height="48" fill="#f2c96a" stroke="#e8dcc0" stroke-width="3"/>
+  <circle cx="104" cy="112" r="7" fill="#ffd873" stroke="#b98a2e" stroke-width="2"/>
+  <circle cx="178" cy="160" r="7" fill="#ffd873" stroke="#b98a2e" stroke-width="2"/>
+  <text x="120" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="bold" fill="#f2e7c9">ARA 689</text>
+</svg>

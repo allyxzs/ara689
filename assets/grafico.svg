@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="Casa de bonecas em corte com os cômodos acesos">
+<rect width="960" height="520" fill="#1d2733"/>
+<text x="480" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#f2e7c9">ARA 689 — Rotinas Domésticas</text>
+<text x="480" y="76" text-anchor="middle" font-family="monospace" font-size="13" fill="#a9b8c4">4 rotinas nesta seg em 4 cômodos, 1,228 kWh estimados, 0 conflito(s), 1 sugestão(ões) dos seus padrões</text>
+<polygon points="60,150 480,84 900,150" fill="#8a4a3a" stroke="#5d3226" stroke-width="4"/>
+<rect x="760" y="92" width="34" height="52" fill="#6e4a3a" stroke="#4a2f24" stroke-width="3"/>
+<rect x="90" y="300" width="260" height="150" fill="rgb(38,48,66)" stroke="#e8dcc0" stroke-width="5"/>
+<text x="108" y="334" font-family="Georgia,serif" font-size="19" fill="#2b2118">sala</text>
+<circle cx="314" cy="336" r="13" fill="#ffd873" stroke="#b98a2e" stroke-width="2"/>
+<text x="108" y="430" font-family="monospace" font-size="13" fill="#2b2118">22:30 Boa noite</text>
+<rect x="350" y="300" width="260" height="150" fill="rgb(250,214,130)" stroke="#e8dcc0" stroke-width="5"/>
+<text x="368" y="334" font-family="Georgia,serif" font-size="19" fill="#2b2118">cozinha</text>
+<circle cx="574" cy="336" r="13" fill="#ffd873" stroke="#b98a2e" stroke-width="2"/>
+<text x="368" y="430" font-family="monospace" font-size="13" fill="#2b2118">07:00 Café da manhã</text>
+<rect x="90" y="150" width="260" height="150" fill="rgb(165,148,104)" stroke="#e8dcc0" stroke-width="5"/>
+<text x="108" y="184" font-family="Georgia,serif" font-size="19" fill="#2b2118">quarto</text>
+<circle cx="314" cy="186" r="13" fill="#ffd873" stroke="#b98a2e" stroke-width="2"/>
+<text x="108" y="280" font-family="monospace" font-size="13" fill="#2b2118">06:30 Acordar suave</text>
+<rect x="350" y="150" width="260" height="150" fill="rgb(38,48,66)" stroke="#e8dcc0" stroke-width="5"/>
+<text x="368" y="184" font-family="Georgia,serif" font-size="19" fill="#2b2118">banheiro</text>
+<text x="368" y="280" font-family="monospace" font-size="13" fill="#8fa3b3">apagado hoje</text>
+<rect x="610" y="150" width="260" height="150" fill="rgb(208,181,117)" stroke="#e8dcc0" stroke-width="5"/>
+<text x="628" y="184" font-family="Georgia,serif" font-size="19" fill="#2b2118">escritório</text>
+<circle cx="834" cy="186" r="13" fill="#ffd873" stroke="#b98a2e" stroke-width="2"/>
+<text x="628" y="280" font-family="monospace" font-size="13" fill="#2b2118">09:00 Expediente em casa</text>
+<rect x="610" y="300" width="260" height="150" fill="rgb(38,48,66)" stroke="#e8dcc0" stroke-width="5"/>
+<text x="628" y="334" font-family="Georgia,serif" font-size="19" fill="#2b2118">varanda</text>
+<text x="628" y="430" font-family="monospace" font-size="13" fill="#8fa3b3">apagado hoje</text>
+<rect x="60" y="450" width="840" height="14" fill="#4a5a43"/>
+<text x="480" y="498" text-anchor="middle" font-family="monospace" font-size="12" fill="#a9b8c4">simulação local — nenhum dispositivo real é controlado</text>
+</svg>
