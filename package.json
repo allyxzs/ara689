@@ -1,0 +1,15 @@
+{
+  "name": "ara689-rotinas-domesticas",
+  "version": "1.0.0",
+  "description": "Casa automatizada por rotinas que aprendem com você: cenas por cômodo, simulação do dia e sugestões dos seus padrões, tudo local e sem controlar dispositivos reais.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
